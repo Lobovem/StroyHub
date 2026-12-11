@@ -2746,35 +2746,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"my-first-api@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "my-first-api@workspace:."
-  dependencies:
-    "@nestjs/cli": "npm:^12.0.0"
-    "@nestjs/common": "npm:^12.0.1"
-    "@nestjs/core": "npm:^12.0.1"
-    "@nestjs/mau": "npm:^0.2.6"
-    "@nestjs/observe": "npm:^0.3.0"
-    "@nestjs/platform-express": "npm:^12.0.1"
-    "@nestjs/schematics": "npm:^12.0.0"
-    "@nestjs/testing": "npm:^12.0.1"
-    "@types/express": "npm:^5.0.0"
-    "@types/node": "npm:^24.0.0"
-    "@types/supertest": "npm:^7.0.0"
-    "@vitest/coverage-v8": "npm:^4.1.2"
-    oxlint: "npm:^1.58.0"
-    oxlint-tsgolint: "npm:^7.0.2001"
-    prettier: "npm:^3.4.2"
-    reflect-metadata: "npm:^0.2.2"
-    rxjs: "npm:^7.8.1"
-    source-map-support: "npm:^0.5.21"
-    supertest: "npm:^7.0.0"
-    typescript: "npm:^6.0.2"
-    vite: "npm:^8.0.0"
-    vitest: "npm:^4.1.2"
-  languageName: unknown
-  linkType: soft
-
 "nanoid@npm:^3.3.20":
   version: 3.3.20
   resolution: "nanoid@npm:3.3.20"
@@ -3566,6 +3537,35 @@ __metadata:
   checksum: 10c0/51201f50e021ef16672593d7434ca239441b7b760e905d9f33df6e4f3954ff54ec0e0a06f100d028af0982d6f25c35cd5cda2ce34eaebccd0250b8befb90d8f1
   languageName: node
   linkType: hard
+
+"stroyHub@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "stroyHub@workspace:."
+  dependencies:
+    "@nestjs/cli": "npm:^12.0.0"
+    "@nestjs/common": "npm:^12.0.1"
+    "@nestjs/core": "npm:^12.0.1"
+    "@nestjs/mau": "npm:^0.2.6"
+    "@nestjs/observe": "npm:^0.3.0"
+    "@nestjs/platform-express": "npm:^12.0.1"
+    "@nestjs/schematics": "npm:^12.0.0"
+    "@nestjs/testing": "npm:^12.0.1"
+    "@types/express": "npm:^5.0.0"
+    "@types/node": "npm:^24.0.0"
+    "@types/supertest": "npm:^7.0.0"
+    "@vitest/coverage-v8": "npm:^4.1.2"
+    oxlint: "npm:^1.58.0"
+    oxlint-tsgolint: "npm:^7.0.2001"
+    prettier: "npm:^3.4.2"
+    reflect-metadata: "npm:^0.2.2"
+    rxjs: "npm:^7.8.1"
+    source-map-support: "npm:^0.5.21"
+    supertest: "npm:^7.0.0"
+    typescript: "npm:^6.0.2"
+    vite: "npm:^8.0.0"
+    vitest: "npm:^4.1.2"
+  languageName: unknown
+  linkType: soft
 
 "strtok3@npm:^10.6.3, strtok3@npm:^10.8.0":
   version: 10.8.0
